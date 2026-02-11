@@ -1,4 +1,4 @@
-cat > README.md << 'EOF'
+
 # Web3Bridge Hardhat & Foundry Beginner Guide
 
 A comprehensive guide demonstrating smart contract deployment using both **Hardhat** and **Foundry** on **Arc Testnet** and **Lisk Sepolia**.
